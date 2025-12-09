@@ -1,0 +1,27 @@
+:root{
+  /* Elegant navy + gold color theme */
+  --bg: #f7fafc;
+  --surface: #ffffff;
+  --primary: #081633; /* deep navy */
+  --primary-dark: #0b2a4b;
+  --accent: #d4af37; /* soft gold */
+  --muted: #4b5563; /* body muted text */
+  --muted-2: #556170; /* secondary muted */
+  --border: #e6e9ee;
+  --soft-border: #eef2f7;
+  --shadow: rgba(8,22,51,0.06);
+
+  --radius-md: 10px;
+  --radius-sm: 6px;
+  --gap: 1rem;
+}
+
+/* Base helpers */
+html,body{background:var(--bg);color:var(--muted);} 
+
+a{color:var(--primary);}
+
+.btn-accent{background:linear-gradient(90deg,var(--primary),var(--primary-dark));color:#fff;border-radius:var(--radius-sm);}
+
+/* Utility for subtle card look */
+.card-soft{background:var(--surface);border-radius:var(--radius-md);box-shadow:0 6px 20px var(--shadow);}

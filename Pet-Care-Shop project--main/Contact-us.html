@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Pet Care Shop</title>
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="Contact-us-style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+<!-- Header Section -->
+<header>
+    <div class="container">
+      <a href="index.html"><h1>Pet Care Shop</h1></a>
+      
+      <button class="menu-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav>
+        <ul class="menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="service-index.html">Services</a></li>
+          <li><a href="Shoping-index.html">Shopping</a></li>
+          <li><a href="Aboutus-index.html">About</a></li>
+          <li><a href="Contact-us.html">Contact</a></li>
+       
+          <li class="cta-item"><a href="Sign-in-index.html" class="cta-btn">Log in</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="menu-overlay"></div>
+  </header>
+
+
+
+  <!-- Elegant Navy Contact Page -->
+  <section class="contact-hero navy-hero">
+    <div class="container hero-wrap">
+      <div class="hero-left">
+        <h1>Contact Pet Life</h1>
+        <p class="lead">We provide compassionate, professional care for your pets. Reach out for appointments, guidance, or urgent support — our team is here to help.</p>
+        <!-- Hero CTA removed as requested -->
+      </div>
+      <div class="hero-right">
+        <div class="contact-summary card-soft">
+          <h3>Visit Us</h3>
+          <p><i class="fas fa-map-marker-alt"></i> Ostim, 100. Yıl Blv 55/F, 06374 Yenimahalle/Ankara</p>
+          <p><i class="fas fa-phone-alt"></i> +90 536 695 5371</p>
+          <p><i class="fas fa-envelope"></i> petcareshop@gmail.com</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-body">
+    <div class="container contact-grid-wide">
+      <div class="left-cards">
+        <div class="card-large contact-card-navy">
+          <h3>Opening Hours</h3>
+          <ul class="hours-list-light">
+            <li><strong>Mon – Fri:</strong> 8:30 AM – 7:00 PM</li>
+            <li><strong>Saturday:</strong> 8:30 AM – 6:00 PM</li>
+            <li><strong>Sunday:</strong> 9:00 AM – 5:00 PM</li>
+            <li><strong>Public Holidays:</strong> Closed</li>
+          </ul>
+        </div>
+
+        <div class="card-large contact-card-navy map-card">
+          <h3>Our Location</h3>
+          <div class="map-wrap">
+            <iframe src="https://www.google.com/maps?q=Ankara,+Ostim&output=embed" aria-hidden="false" aria-label="Location map"></iframe>
+          </div>
+        </div>
+      </div>
+
+      <aside class="form-column card-soft" id="form">
+        <h3>Book an Appointment</h3>
+        <form action="https://submit-form.com/IUy690hZz" method="post" class="contact-form-modern">
+          <div class="input-row">
+            <input type="text" name="name" placeholder="Full name" required>
+            <input type="email" name="email" placeholder="Email address" required>
+          </div>
+          <div class="input-row">
+            <input type="tel" name="phone" placeholder="Phone" required>
+            <select name="service" required>
+              <option value="">Select service</option>
+              <option>Grooming</option>
+              <option>Training</option>
+              <option>Medical Checkup</option>
+            </select>
+          </div>
+          <textarea name="message" rows="5" placeholder="How can we help?" required></textarea>
+          <div class="form-actions">
+            <button class="btn-accent" type="submit">Send Request</button>
+            <button type="button" class="btn-ghost" onclick="location.href='tel:+905366955371'">Call Us</button>
+          </div>
+        </form>
+      </aside>
+    </div>
+  </section>
+
+
+
+
+
+  <!-- Footer Section -->
+<footer class="footer">
+  <div class="container footer-content">
+    <div class="footer-info">
+      <p>Ostim, 100. Yıl Blv 55/F, 06374 Yenimahalle/Ankara</p>
+      <p>petcareshop@gmail.com</p>
+    </div>
+    <ul class="footer-links">
+      <li><a href="service-index.html">Services</a></li>
+      <li><a href="Shoping-index.html">Shopping</a></li>
+      <li><a href="Aboutus-index.html">About us</a></li>
+      <li><a href="Contact-us.html">Contact</a></li>
+    </ul>
+    <div class="footer-social">
+        <a href="https://www.instagram.com/maahir.03/"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.instagram.com/maahir.03/"><i class="fab fa-facebook"></i></a>
+        <a href="https://www.instagram.com/maahir.03/"><i class="fab fa-linkedin"></i></a>
+        <a href="https://www.instagram.com/maahir.03/"><i class="fab fa-youtube"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const menuToggle = document.querySelector('.menu-toggle');
+  const navMenu = document.querySelector('header nav');
+  const menuOverlay = document.querySelector('.menu-overlay');
+  const menuLinks = document.querySelectorAll('header nav .menu a');
+
+  if (menuToggle && navMenu && menuOverlay) {
+    const closeMenu = () => {
+      navMenu.classList.remove('active');
+      menuToggle.classList.remove('active');
+      menuOverlay.classList.remove('active');
+    };
+
+    menuToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+      menuToggle.classList.toggle('active');
+      menuOverlay.classList.toggle('active');
+    });
+
+    menuOverlay.addEventListener('click', closeMenu);
+    menuLinks.forEach(link => link.addEventListener('click', closeMenu));
+  }
+</script>
+</body>
+</html>
